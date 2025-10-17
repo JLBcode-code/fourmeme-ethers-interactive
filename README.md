@@ -43,7 +43,7 @@ cp .env.example .env
 
 ```bash
 # BSC RPC node URL
-RPC_URL=https://bsc.blockrazor.xyz/1977804445815148544
+RPC_URL=https://bsc.blockrazor.xyz/
 
 # BSC WebSocket node URL (for event listening)
 WSS_URL=wss://multi-flashy-research.bsc.quiknode.pro/your-key

@@ -43,7 +43,7 @@ cp .env.example .env
 
 ```bash
 # BSC RPC 节点地址
-RPC_URL=https://bsc.blockrazor.xyz/1977804445815148544
+RPC_URL=https://bsc.blockrazor.xyz/
 
 # BSC WebSocket 节点地址（用于事件监听）
 WSS_URL=wss://multi-flashy-research.bsc.quiknode.pro/your-key
