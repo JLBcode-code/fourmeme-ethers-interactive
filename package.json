@@ -4,8 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node src/bot.js",
-    "install":"npm install"
+    "start": "node src/bot.js"
   },
   "dependencies": {
     "@fnzero/four-trading-sdk": "^1.1.1",
